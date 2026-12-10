@@ -29,41 +29,44 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:https://pflmma.com/event/pflmena-12
 SUMMARY:PFL MENA 12
-DTSTAMP:20261209T082214Z
+DTSTAMP:20261210T015318Z
 DTSTART;TZID=America/New_York:20261211T210000
 DTEND;TZID=America/New_York:20261212T000000
 DESCRIPTION:• Diani vs. Zouad @170\n• Djiroun vs. Fahmi @155\n• Boudegzdame
   vs. Saadi @145\n• Albrahim vs. Ahmed Moustafa @170\n• Basahel vs. Taha @12
  5\n• Alqallaf vs. Altadmori @\n• Al Ammari vs. Wakim @160\n• Marhoon vs. Gr
  imes @125\n• Al-Hammadi vs. Osmani @160\n\nhttps://pflmma.com/event/pflmena
- -12\n\nAccurate as of Dec 9\, 8:22 AM UTC
+ -12\n\nAccurate as of Dec 10\, 1:53 AM UTC
 LOCATION:Dhahran Expo\, Khobar\, Saudi Arabia
 END:VEVENT
 BEGIN:VEVENT
 UID:https://pflmma.com/event/pfl-africa-kigali-2026
 SUMMARY:PFL Africa Kigali
-DTSTAMP:20261209T082214Z
+DTSTAMP:20261210T015318Z
 DTSTART;TZID=America/New_York:20261212T210000
 DTEND;TZID=America/New_York:20261213T000000
-DESCRIPTION:• Boris Esperança vs. Samuel @170\n• Joseph vs. Uchegbu @135\n•
-  Ukah vs. Van Rooij @115\n• Mugo vs. Kiala @115\n• Godogo vs. Errami @135\n
- \nhttps://pflmma.com/event/pfl-africa-kigali-2026\n\nAccurate as of Dec 9\,
-  8:22 AM UTC
+DESCRIPTION:• Boris Esperança vs. Samuel @170\n• Ocheme vs. Al Kurdi @155\n
+ • Joseph vs. Uchegbu @135\n• Ukah vs. Van Rooij @115\n• Clarke vs. Odongo O
+ chieno @265\n• Fongno vs. Lamptey @185\n• Pereira vs. Ba @170\n• Mugo vs. K
+ iala @115\n• Salim Zigui vs. Noel Moufouha @176\n• Godogo vs. Errami @135\n
+ • Yahuza vs. Abdelbaset @185\n• Thompson vs. Mor @155\n• Lamkhanat vs. Omed
+ a @135\n\nhttps://pflmma.com/event/pfl-africa-kigali-2026\n\nAccurate as of
+  Dec 10\, 1:53 AM UTC
 LOCATION:BK Arena\, Kigali\, Rwanda
 END:VEVENT
 BEGIN:VEVENT
 UID:https://pflmma.com/event/pfl-lyon-2026
 SUMMARY:PFL Lyon
-DTSTAMP:20261209T082214Z
+DTSTAMP:20261210T015318Z
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T180000
 DESCRIPTION:• Lapilus vs. McKee @135\n• Atangana vs. Battle @185\n• Abdoura
  guimov vs. Binder @170\n• Tandia vs. Lohoré @170\n• Edwards vs. Bouafia @18
  5\n• Adiguzel vs. Cartwright @135\n• Gassama vs. Bradford @205\n• Garnett v
- s. Meredith @135\n• Brachet vs. Meskini @145\n• Clarke vs. Shainidze @135\n
- • Hamou vs. Bouazza @145\n• Parente vs. Shehu @155\n• Aschenbrenner vs. Chi
- pito @115\n\nhttps://pflmma.com/event/pfl-lyon-2026\n\nAccurate as of Dec 9
- \, 8:22 AM UTC
+ s. Meredith @135\n• Partida vs. Pereira @135\n• Brachet vs. Meskini @145\n•
+  Clarke vs. Shainidze @135\n• Hamou vs. Bouazza @145\n• Parente vs. Shehu @
+ 155\n• Aschenbrenner vs. Chipito @115\n\nhttps://pflmma.com/event/pfl-lyon-
+ 2026\n\nAccurate as of Dec 10\, 1:53 AM UTC
 LOCATION:LDLC Arena\, Lyon\, France
 END:VEVENT
 END:VCALENDAR
