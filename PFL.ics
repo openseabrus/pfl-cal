@@ -27,24 +27,9 @@ END:STANDARD
 END:VTIMEZONE
 
 BEGIN:VEVENT
-UID:https://pflmma.com/event/pfl-africa-kigali-2026
-SUMMARY:PFL Africa Kigali
-DTSTAMP:20261212T044224Z
-DTSTART;TZID=America/New_York:20261212T210000
-DTEND;TZID=America/New_York:20261213T000000
-DESCRIPTION:• Boris Esperança vs. Samuel @170\n• Ocheme vs. Al Kurdi @155\n
- • Joseph vs. Uchegbu @135\n• Ukah vs. Van Rooij @115\n• Clarke vs. Odongo O
- chieno @265\n• Fongno vs. Lamptey @185\n• Pereira vs. Ba @170\n• Mugo vs. K
- iala @115\n• Salim Zigui vs. Noel Moufouha @176\n• Godogo vs. Errami @135\n
- • Yahuza vs. Abdelbaset @185\n• Thompson vs. Mor @155\n• Lamkhanat vs. Omed
- a @135\n\nhttps://pflmma.com/event/pfl-africa-kigali-2026\n\nAccurate as of
-  Dec 12\, 4:42 AM UTC
-LOCATION:BK Arena\, Kigali\, Rwanda
-END:VEVENT
-BEGIN:VEVENT
 UID:https://pflmma.com/event/pfl-lyon-2026
 SUMMARY:PFL Lyon
-DTSTAMP:20261212T044224Z
+DTSTAMP:20261212T232829Z
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T180000
 DESCRIPTION:• Lapilus vs. McKee @135\n• Atangana vs. Battle @185\n• Abdoura
@@ -53,7 +38,7 @@ DESCRIPTION:• Lapilus vs. McKee @135\n• Atangana vs. Battle @185\n• Abdour
  s. Meredith @135\n• Partida vs. Pereira @135\n• Brachet vs. Meskini @145\n•
   Clarke vs. Shainidze @135\n• Hamou vs. Bouazza @145\n• Parente vs. Shehu @
  155\n• Aschenbrenner vs. Chipito @115\n\nhttps://pflmma.com/event/pfl-lyon-
- 2026\n\nAccurate as of Dec 12\, 4:42 AM UTC
+ 2026\n\nAccurate as of Dec 12\, 11:28 PM UTC
 LOCATION:LDLC Arena\, Lyon\, France
 END:VEVENT
 END:VCALENDAR
