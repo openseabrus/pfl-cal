@@ -29,7 +29,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:https://pflmma.com/event/pfl-lyon-2026
 SUMMARY:PFL Lyon
-DTSTAMP:20261217T034751Z
+DTSTAMP:20261217T104006Z
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T180000
 DESCRIPTION:• Lapilus vs. McKee @135\n• Atangana vs. Battle @185\n• Abdoura
@@ -38,7 +38,7 @@ DESCRIPTION:• Lapilus vs. McKee @135\n• Atangana vs. Battle @185\n• Abdour
  s. Meredith @135\n• Partida vs. Pereira @135\n• Brachet vs. Meskini @145\n•
   Clarke vs. Shainidze @135\n• Hamou vs. Bouazza @145\n• Parente vs. Shehu @
  155\n• Aschenbrenner vs. Chipito @115\n\nhttps://pflmma.com/event/pfl-lyon-
- 2026\n\nAccurate as of Dec 17\, 3:47 AM UTC
+ 2026\n\nAccurate as of Dec 17\, 10:40 AM UTC
 LOCATION:LDLC Arena\, Lyon\, France
 END:VEVENT
 END:VCALENDAR
